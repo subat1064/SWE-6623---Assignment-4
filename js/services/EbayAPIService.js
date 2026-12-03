@@ -38,7 +38,7 @@ return this.parseProductResponse(data);
   // Future fetch/JSON mapping method; only accepts non-sensitive catalog response data.
   parseProductResponse(json) { 
     return (json.itemSummaries || []).map(item => ({ 
-      id: item.itemId, title: item.title, price: Number(item.price?.value), quantity: undefined, condition: item.condition || 'Unknown', description: item.shortDescription || '', category: 'eBay', age: 'all', tags: [] 
+id: item.itemId, title: item.title, price: Number.isFinite(Number(item.price?.value)) ? Number(item.price?.value) : 0, quantity: undefined,
     })); 
   }
 }
