@@ -33,7 +33,7 @@ export class GiftRecommender {
    * @returns 
    */
   rankProducts(items, recipient) { 
-    return items.map(item => ({ ...item, matchScore: item.tags.filter(tag => recipient.interests.some(interest => tag.includes(interest) || interest.includes(tag))).length })).sort((a, b) => b.matchScore - a.matchScore || a.price - b.price); 
+    return items.map(item => ({ ...item, matchScore: (item.tags || []).filter(tag => recipient.interests.some(interest => tag.includes(interest) || interest.includes(tag))).length })).sort((a, b) => b.matchScore - a.matchScore || a.price - b.price); 
   }
   
   /**
