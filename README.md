@@ -106,7 +106,7 @@ Our limitations include browser storage that is not encrypted and can be read by
 
 ## AI usage statement
 
-AI tools were used in this project. ChatGPT-6 was used by Aminah Babar for troubleshooting and guidance while setting up and testing the eBay API integration, and working through errors and getting the backend connected to the Sandbox API. Aminah did the testing and the set-up in the terminal herself. Claude was used by Subat Amin to create the user interface for the application (CSS, JavaScript), but deployment, implementation, and testing were done herself before committing the design. Ariyana Perkins used ChatGPT-6 to create an initial structure but the code was edited by the team and the AI-generated response was not our final solution.
+AI tools were used in this project. ChatGPT-6 was used by Aminah Babar for troubleshooting and guidance while setting up and testing the eBay API integration, and working through errors and getting the backend connected to the Sandbox API. Aminah did the testing and the set-up in the terminal herself. Claude was used by Subat Amin to create the user interface for the application (CSS, JavaScript), but deployment, implementation, and testing were done herself before committing the design. Ariyana Perkins used ChatGPT-6 to create an initial structure but the code was edited by the team and the AI-generated response was not our final solution. I guess Hunter used Claude for some tweaks to test cases for the recipient tests.
 
 ## Team
 
